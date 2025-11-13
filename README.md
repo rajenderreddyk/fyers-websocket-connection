@@ -1,6 +1,11 @@
 # Fyers WebSocket Connection - Get All Active Options Data
 
-A Python library to fetch and stream all active options data from Fyers API with WebSocket support for real-time updates.
+A library to fetch and stream all active options data from Fyers API with WebSocket support for real-time updates.
+
+**Available in both Python and C#!**
+
+- 🐍 **[Python Implementation](.)** - Full-featured Python library with pandas integration
+- 💠 **[C# Implementation](FyersWebSocketClient/)** - .NET 6.0+ library using official fyers-api-v3 SDK ([C# Documentation](FyersWebSocketClient/README_CSHARP.md))
 
 ## Features
 
@@ -12,6 +17,8 @@ A Python library to fetch and stream all active options data from Fyers API with
 - 🛠️ Easy-to-use API with comprehensive error handling
 
 ## Installation
+
+### Python Installation
 
 1. Clone the repository:
 ```bash
@@ -34,6 +41,10 @@ cp .env.example .env
 FYERS_APP_ID=your_app_id_here
 FYERS_ACCESS_TOKEN=your_access_token_here
 ```
+
+### C# Installation
+
+See the **[C# Documentation](FyersWebSocketClient/README_CSHARP.md)** for detailed installation and usage instructions.
 
 ## Quick Start
 
